@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details</title>
+    <!-- Material-UI CDN (example, you might use npm for a real project) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .employee-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            transition: transform 0.3s ease-in-out;
+        }
+        .employee-card:hover {
+            transform: translateY(-5px);
+        }
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid #1976d2; /* Material-UI primary color */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .employee-name {
+            font-size: 2.2em;
+            font-weight: 700;
+        }
+        .employee-title {
+            font-size: 1.2em;
+            color: #1976d2; /* Material-UI primary color */
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .employee-details {
+            text-align: left;
+            margin-top: 25px;
+        }
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #555;
+            font-size: 1em;
+        }
+        .detail-item .material-icons {
+            margin-right: 15px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="employee-card">
+        <!-- You can replace this with an actual image URL -->
+        <img src="https://i.pravatar.cc/150?u=satish" alt="Profile Picture" class="profile-picture">
+        <h2 class="employee-name">Satish Kumar</h2>
+        <p class="employee-title">Software Engineer</p>
+        <div class="employee-details">
+            <div class="detail-item"><i class="material-icons">email</i><span>satish.k@example.com</span></div>
+            <div class="detail-item"><i class="material-icons">phone</i><span>+91 1234567890</span></div>
+            <div class="detail-item"><i class="material-icons">location_on</i><span>Karnataka, India</span></div>
+        </div>
+    </div>
+</body>
+</html>
